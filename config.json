@@ -1,0 +1,1 @@
+{"projet": "mlops_project", "region": "ca-central-1", "modeles": [{"nom": "iris", "accuracy": 0.75}, {"nom": "dev_predict", "accuracy": 0.92}, {"nom": "llm-api", "accuracy": 0.88}]}
